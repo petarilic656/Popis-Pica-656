@@ -1,0 +1,879 @@
+[
+  {
+    "category": "BELA VINA",
+    "name": "Džervin Sauvignon Blanc 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "BELA VINA",
+    "name": "Jović Chardonnay 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "BELA VINA",
+    "name": "Tikveš Luda Mara 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "BELA VINA",
+    "name": "Deurić Severna Morava",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "BELA VINA",
+    "name": "Tamjanika Stota Suza 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "BELA VINA",
+    "name": "Tikveš Bela Voda 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "CRVENA VINA",
+    "name": "Džervin Cuve 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "CRVENA VINA",
+    "name": "Milosavljević Prokupac 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "CRVENA VINA",
+    "name": "Deurić Probus 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "CRVENA VINA",
+    "name": "Vukoje Vranac 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "CRVENA VINA",
+    "name": "Bermet Kiš 0,5 l",
+    "volume": 0.5,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "CRVENA VINA",
+    "name": "Radovanović Cab. Reserve 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "CRVENA VINA",
+    "name": "Tikveš Barovo 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "ROZE VINA",
+    "name": "Džervin Nijansa Rose 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "ROZE VINA",
+    "name": "Erdevik Roze Nostra 0,75",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "ROZE VINA",
+    "name": "Stemina Minna Rose 0,75 (litar)",
+    "volume": 0.75,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank",
+      "vitrina"
+    ]
+  },
+  {
+    "category": "PENUŠAVA VINA",
+    "name": "Prosecco 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Šljivovica",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Dunjevača",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Loza Žolta Tikveš 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Orahovaca Manastir Kovilj 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Martini",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Džin",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Medovača Žarić 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Vodka",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Vinjak",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Vinjak 5",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Campari",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "BB klekovača",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Jägermeister",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Pelinovac",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Jack Daniels",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Ballantine’s",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Chivas",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Johnny Walker Black 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Johnny Walker Red",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Jameson lit",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Baileys Irish Cream 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Courvoisier",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Vekija",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Amaro Montenegro 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Rakija od divlje kruške 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Viljamovka 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Gorda šljiva 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Kajsijevača 0,7",
+    "volume": 0.7,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "RAKIJE",
+    "name": "Dunja nova",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Sok fl. breskva",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Đus",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "sank",
+      "frizider"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Sok fl. jabuka",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Sok fl. borovnica",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Sok fl. jagoda",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Cedevita narandža",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Cedevita limun",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "TOPLI NAPICI",
+    "name": "Nes kafa",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "TOPLI NAPICI",
+    "name": "Kafa kom (kesica)",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "TOPLI NAPICI",
+    "name": "Espresso",
+    "volume": null,
+    "unit": "kg",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Budweiser tamni",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Budweiser 0,33 (svetli)",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Kronenbourg 1664 Blanc",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "San Miguel",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Tuborg",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Somersby jabuka",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Somersby kruška",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Sprite",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Sweps Tonik",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Fanta",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Koka kola zero",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Sweps bitter lemon",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Flaširana voda 0,7",
+    "volume": 0.7,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ],
+    "countAsBottles": true
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Flaširana voda 0,3",
+    "volume": 0.3,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "sank"
+    ],
+    "countAsBottles": true
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Kisela voda 0,3",
+    "volume": 0.3,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "sank"
+    ],
+    "countAsBottles": true
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Kisela voda 0,7",
+    "volume": 0.7,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ],
+    "countAsBottles": true
+  },
+  {
+    "category": "CRVENA VINA",
+    "name": "Vino kuće merlot (crveno-lit)",
+    "volume": null,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ],
+    "directLiters": true
+  },
+  {
+    "category": "BELA VINA",
+    "name": "Vino kuće chardonnay (belo-lit)",
+    "volume": null,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ],
+    "directLiters": true
+  },
+  {
+    "category": "ROZE VINA",
+    "name": "Vino kuće rose (roze-lit)",
+    "volume": null,
+    "unit": "L",
+    "locations": [
+      "magacin",
+      "frizider",
+      "sank"
+    ],
+    "directLiters": true
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Kokta 0,25",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "Koka kola",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Lav - bure",
+    "volume": null,
+    "unit": "",
+    "locations": [
+      "magacin"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Carlsberg - bure",
+    "volume": null,
+    "unit": "",
+    "locations": [
+      "magacin"
+    ]
+  },
+  {
+    "category": "PIVA",
+    "name": "Erdinger - bure",
+    "volume": null,
+    "unit": "",
+    "locations": [
+      "magacin"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Ramazzotti",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "ALKOHOLNA PIĆA",
+    "name": "Rum",
+    "volume": null,
+    "unit": "flaša",
+    "locations": [
+      "magacin",
+      "sank"
+    ]
+  },
+  {
+    "category": "BEZALKOHOLNA PIĆA",
+    "name": "SODA",
+    "volume": null,
+    "unit": "kom",
+    "locations": [
+      "magacin",
+      "frizider"
+    ]
+  }
+]

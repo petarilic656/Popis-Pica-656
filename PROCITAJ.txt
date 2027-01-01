@@ -1,0 +1,55 @@
+POPIS PIĆA — NOVA ISPRAVLJENA VERZIJA
+
+Raspakuj ceo ZIP u novi folder i otvori index.html. Baza od 83 proizvoda je ugrađena u aplikaciju.
+
+PRAVILA UNOSA I UKUPNOG ZBIRA:
+- Sva pića sa poznatom zapreminom flaše unose se kao broj flaša na SVIM lokacijama.
+- U kolonama Magacin, Frižider, Šank i Sala prikazuje se broj komada (kom).
+- Samo u koloni Ukupno broj flaša se množi zapreminom i prikazuje u litrima (L).
+- Gazirana i negazirana voda ostaju u komadima i u Ukupno.
+- Kokta ostaje u komadima i u Ukupno.
+- Pivo u buretu ostaje broj buradi, bez jedinice.
+- Pića bez definisane zapremine ostaju u svojoj jedinici (npr. flaša/kom), bez preračunavanja.
+- Espresso se vodi u kilogramima (kg).
+- Vina kuće koja se unose direktno u litrima ostaju u litrima.
+
+Ova verzija koristi novu memorijsku oznaku, pa se stari sačuvani popis ne prenosi automatski.
+
+IZVOZ U EXCEL: Dugme 'Izvoz za Excel (.xlsx)' pravi pravi Excel dokument direktno, bez CSV konverzije i bez internet konekcije.
+
+
+FRIŽIDER KUHINJA: Dodato je 32 stavke i njihov redosled unosa prati spisak koji je korisnik dostavio. Svetli i tamni Budweiser su odvojene stavke.
+
+
+ŠANK: Redosled unosa prati spisak koji je korisnik dostavio: negazirani sokovi, vode po veličini i gaziranosti, izabrana piva, gazirani sokovi, kafa i Cedevita. Đus je jedini naziv za sok od narandže; raniji dupli naziv je uklonjen. Nakon toga se prikazuju sva ostala alkoholna pića iz Magacina, osim piva u buretu. Isti proizvodi ostaju jedinstvene stavke; količine se vode odvojeno po lokacijama.
+
+
+DODATA LOKACIJA: VITRINA ZA VINO. U njoj se popisuju sva crvena, roze i bela vina iz baze, osim tri vina kuće. Penušavo vino Prosecco nije uključeno.
+
+
+VAŽNO – UNOS NA ŠANKU:
+Tečna pića na Šanku unose se direktno u litrima (npr. 0,55), ne kao broj flaša. Magacin i Frižider kuhinja se za flaširana pića vode u komadima, a ukupno se preračunava u litre prema zapremini proizvoda. Za flaše bez navedene zapremine koristi se 1 L po flaši. Piva, vode, Kokta, kafa i Cedevita zadržavaju svoje jedinice.
+
+
+ISPRAVKA DUPLIKATA PIVA: Kronenberg i Kronenbourg 1664 Blanc su objedinjeni u jednu stavku: Kronenbourg 1664 Blanc. Ta stavka se popisuje u Magacinu, Frižideru kuhinja i Šanku. Ne sabira se kao dva različita proizvoda.
+
+
+PRAVILA JEDINICA (VERZIJA 24.12.2026)
+- Sva bezalkoholna pica: kom u svim lokacijama i u ukupnom zbiru.
+- Sva piva: kom u svim lokacijama i u ukupnom zbiru.
+- Voda i soda: kom u svim lokacijama i u ukupnom zbiru.
+- Vina: kom u Magacinu, Frizideru kuhinja i Vitrini za vino; na Sanku direktno unos u L. Ukupno se preracunava u L.
+- Rakije: kom u Magacinu i Frizideru kuhinja; na Sanku direktno unos u L. Ukupno se preracunava u L.
+- Espresso: kg.
+- Pivo u buretu: broj buradi, bez oznake jedinice.
+- Kolicine na Sanku za vina i rakije unose se direktno u litrima (npr. 0.55).
+
+
+ISPRAVKA DUPLIKATA SOKA: „Sok fl. džus“ i „Sok fl. narandža“ predstavljaju isti sok. Objedinjeni su u jednu stavku „Đus“, sa lokacijama Magacin, Frižider kuhinja i Šank. Ukupan broj proizvoda je 83.
+
+
+POSEBNO PRAVILO – VINA KUĆE:
+Vino kuće Merlot (crveno), Chardonnay (belo) i Rose (roze) unose se direktno u litrima (L) u svim poljima: Magacin (polica i frižider), Frižider kuhinja i Šank. Ne unosi se broj flaša i ne vrši se dodatno preračunavanje. Primer: 3 L + 2 L + 0,55 L = 5,55 L.
+
+
+DODATNE ISPRAVKE: Koka kola i Koka kola zero sada se popisuju i na Šanku. Kod alkoholnih pića i rakija broj se prikazuje bez oznake „kom“; vina i dalje zadržavaju postojeće pravilo jedinica, a ukupne količine rakija se prikazuju u litrima.

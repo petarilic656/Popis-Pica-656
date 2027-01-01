@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Popis pića</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<h1>Popis pića</h1><p class="small">ISPRAVLJENA VERZIJA • Offline evidencija</p>
+
+<section id="start" class="panel">
+<h2>Novi popis</h2><p>Početak popisa se automatski beleži.</p>
+<p class="small" id="loadedInfo"></p>
+<button class="primary" onclick="startCount()">Započni popis</button>
+<div class="buttons"><button class="secondary" onclick="resumeCount()">Nastavi prethodni</button><button class="secondary" onclick="clearAll()">Obriši podatke</button></div>
+</section>
+
+<section id="count" class="hidden">
+<div class="panel"><div class="small" id="locationLabel"></div><div class="progress"><div id="bar"></div></div><div class="small" id="progressText"></div></div>
+<div class="panel"><span class="tag" id="category"></span><div class="product-name" id="productName"></div><p class="small" id="productInfo"></p>
+<div id="magacinFields" class="hidden"><div class="fields">
+<label>Polica<input id="shelf" type="number" min="0" step="any" placeholder="0"></label>
+<label>Frižider<input id="storageFridge" type="number" min="0" step="any" placeholder="0"></label>
+</div><p class="small">U Magacinu za pića sa poznatom zapreminom unosi broj flaša (kom); u koloni Ukupno prikazuju se litri. Voda se uvek vodi u komadima.</p></div>
+<div id="singleField"><label><span id="singleLabelText">Količina</span><input id="quantity" type="number" min="0" step="any" placeholder="0"></label><p class="small" id="singleHint"></p></div>
+<div class="buttons"><button class="secondary" onclick="previous()">Nazad</button><button class="secondary" onclick="skip()">Preskoči</button></div>
+<button class="primary" style="margin-top:10px" onclick="saveNext()">Sačuvaj i sledeći</button></div>
+</section>
+
+<section id="finish" class="panel hidden"><h2>Popis je završen</h2><p id="timeInfo"></p>
+<button class="primary" onclick="results()">Pregled rezultata</button>
+<div class="buttons"><button class="secondary" onclick="exportCSV()">Izvoz za Excel (.xlsx)</button><button class="secondary" onclick="exportJSON()">JSON rezervna kopija</button></div><p class="small" id="exportStatus" aria-live="polite"></p>
+<button class="secondary" style="width:100%;margin-top:10px" onclick="show('count');step=Math.max(0,tasks.length-1);render()">Nazad na popis</button></section>
+
+<section id="results" class="panel hidden"><h2>Rezultati</h2><div id="resultTable"></div>
+<button class="secondary" style="width:100%;margin-top:15px" onclick="show('finish')">Nazad</button></section>
+</main><script src="app.js"></script></body></html>
